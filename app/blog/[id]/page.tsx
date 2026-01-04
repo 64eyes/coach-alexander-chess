@@ -105,7 +105,7 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
                 </div>
                 <div className="flex items-start">
                   <CheckCircle2 className="w-5 h-5 text-[var(--color-gold)] mr-3 mt-0.5 flex-shrink-0" />
-                  <span className="text-gray-700 text-sm">NCAA Financial Member</span>
+                  <span className="text-gray-700 text-sm">Nigerian Chess Arbiters Association Financial Member</span>
                 </div>
                 <div className="flex items-start">
                   <CheckCircle2 className="w-5 h-5 text-[var(--color-gold)] mr-3 mt-0.5 flex-shrink-0" />

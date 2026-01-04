@@ -45,8 +45,8 @@ export default function Home() {
             </div>
             
             {/* Right: Professional Profile Card */}
-            <div className="flex justify-center">
-              <ProfileCard />
+            <div className="flex justify-center items-center">
+              <ProfileCard variant="home" />
             </div>
           </div>
         </div>
