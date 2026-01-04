@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+:root {
+  --color-gold: #D4AF37;
+  --color-deep-green: #2d5016;
+  --color-charcoal: #36454F;
+  --color-bg-light: #fafafa;
+}
+
+body {
+  background-color: var(--color-bg-light);
+  color: var(--color-charcoal);
+  font-family: var(--font-inter), system-ui, -apple-system, sans-serif;
+}
